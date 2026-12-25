@@ -39,7 +39,7 @@ tbody tr { cursor: pointer; }
 tbody tr:hover, tbody tr:focus { background: #e3f1ed; outline: none; }
 tbody tr.terpilih { background: #d4e8cf; }
 .pesan-kosong { padding: 12px; background: #fff6d6; border: 1px solid #e3c85a; border-radius: 6px; }
-.kaki { padding: 12px 20px 24px; font-size: 0.85rem; color: #c1debf; }
+.kaki { padding: 12px 20px 24px; font-size: 0.85rem; color: #395237; }
 .kaki p { margin: 0 0 4px; }
 /* Layar sempit: panel disusun ke bawah. */
 @media (max-width: 800px) {
